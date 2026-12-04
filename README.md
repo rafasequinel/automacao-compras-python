@@ -10,7 +10,7 @@ Em operações de compras e suprimentos, é comum que solicitações, cotações
 ## ⚙️ Como a Solução Funciona
 A arquitetura do projeto é dividida em dois módulos principais:
 * **Interface e Automação (`main.py`):** executa a interface da aplicação e automatiza o registro do fluxo de compras, padronizando a entrada de dados e agilizando a comparação de orçamentos (equalização de propostas).
-* **Persistência e Governança (`banco_de_dados.py`):** a cada novo fluxo gerado, o sistema estrutura e alimenta automaticamente um **banco de dados relacional em SQL**, centralizando todos os dados daquela compra (itens, fornecedores, valores, condições e histórico) para consultas futuras e geração de indicadores.
+* **Persistência e Governança (`gerador_pdf.py`):** a cada novo fluxo gerado, o sistema estrutura e alimenta automaticamente um **banco de dados relacional em SQL**, centralizando todos os dados daquela compra (itens, fornecedores, valores, condições e histórico) para consultas futuras e geração de indicadores.
 
 ## Escalabilidade e Adaptação
 Embora desenhado inicialmente para o fluxo de compras e cotações, o núcleo da aplicação (interface de entrada + automação em Python + modelagem relacional em SQL) possui arquitetura modular e pode ser facilmente adaptado para outras frentes operacionais, como:
